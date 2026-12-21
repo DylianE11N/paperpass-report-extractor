@@ -1,11 +1,14 @@
-# PaperPass 报告解包
+## 非常无聊的小工具 之 PaperPass 离线报告解包
 
-一个 Windows 小工具，将 PaperPass ZIP 报告拖入窗口后，自动把 AIGC 报告和查重报告提取到压缩包所在文件夹。
+# 在日常下载PAPERPASS论文离线查重结果时，你一定遇到过要zip解包，和面对乱七八糟的乱码文件。
+<img width="2784" height="760" alt="Snipaste_2026-12-21_17-26-49" src="https://github.com/user-attachments/assets/025f52e2-8f0b-44e1-8057-806a2fd5e164" />
+<img width="1999" height="569" alt="Snipaste_2026-12-21_17-33-01" src="https://github.com/user-attachments/assets/78ef616b-8865-408b-ba76-5bba8a9d2948" />
+
+# 这个 Windows 只需要将 PaperPass ZIP 报告拖入窗口后，就会自动把 AIGC 报告和查重报告提取到压缩包所在文件夹。
 
 - 文件名包含 `AIGC` 的 PDF 识别为 AIGC 报告，同一文件夹中唯一的另一个 PDF 识别为查重报告。
 - 输出文件名为 `PAPERPASS_AIGC率报告.pdf` 和 `PAPERPASS_查重率报告.pdf`。
 - 两个文件提取完成后删除原 ZIP。若目标文件已存在或不能唯一识别报告，则保留 ZIP 并提示错误。
-- 文件在本机处理，不上传报告。
 
 ## 使用
 
