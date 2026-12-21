@@ -1,8 +1,9 @@
-## 非常无聊的小工具 之 PaperPass 离线报告解包
+## [非常无聊的小工具] 之 PaperPass 离线报告解包
 
 # 在日常下载PAPERPASS论文离线查重结果时，你一定遇到过要zip解包，和面对乱七八糟的乱码文件。
 <img width="2784" height="760" alt="Snipaste_2026-12-21_17-26-49" src="https://github.com/user-attachments/assets/025f52e2-8f0b-44e1-8057-806a2fd5e164" />
-<img width="1999" height="569" alt="Snipaste_2026-12-21_17-33-01" src="https://github.com/user-attachments/assets/78ef616b-8865-408b-ba76-5bba8a9d2948" />
+<img width="1999" height="569" alt="Snipaste_2026-12-21_17-36-10" src="https://github.com/user-attachments/assets/3dab954c-5aa9-49a8-9f56-97782e8db72d" />
+
 
 # 这个 Windows 只需要将 PaperPass ZIP 报告拖入窗口后，就会自动把 AIGC 报告和查重报告提取到压缩包所在文件夹。
 
@@ -13,6 +14,9 @@
 ## 使用
 
 在 Windows 上运行程序，将 ZIP 报告拖入窗口。要求系统安装 .NET Framework 4.8。
+
+<img width="1240" height="780" alt="Snipaste_2026-12-21_17-37-18" src="https://github.com/user-attachments/assets/bb709a7d-f743-4383-9741-8904b70680ca" />
+## 界面特点：拥有非常apple的圆角和半透明的背景
 
 ## 编译
 
