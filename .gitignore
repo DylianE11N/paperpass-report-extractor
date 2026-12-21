@@ -1,0 +1,6 @@
+/dist/
+*.zip
+*.pdf
+*.exe
+*.pdb
+.vs/
