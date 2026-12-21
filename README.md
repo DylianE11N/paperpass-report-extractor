@@ -18,7 +18,3 @@
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-
-生成的程序位于 `dist/PaperPass报告解包.exe`。图标由 `IconBuilder.cs` 中的线条和色块生成。`dist` 和所有报告文件不会提交到 Git。
-
-本项目是独立工具，与 PaperPass 官方无关联。
