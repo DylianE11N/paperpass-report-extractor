@@ -1,5 +1,8 @@
 ## [非常无聊的小工具] 之 PaperPass 离线报告解包
 
+[📦 下载发行版 v1.0.0](https://github.com/DylianE11N/paperpass-report-extractor/releases/tag/v1.0.0)
+
+
 # 在日常下载PAPERPASS论文离线查重结果时，你一定遇到过要zip解包，和面对乱七八糟的乱码文件。
 <img width="2784" height="760" alt="Snipaste_2026-12-21_17-26-49" src="https://github.com/user-attachments/assets/025f52e2-8f0b-44e1-8057-806a2fd5e164" />
 <img width="1999" height="569" alt="Snipaste_2026-12-21_17-36-10" src="https://github.com/user-attachments/assets/3dab954c-5aa9-49a8-9f56-97782e8db72d" />
