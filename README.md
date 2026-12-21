@@ -19,7 +19,10 @@
 在 Windows 上运行程序，将 ZIP 报告拖入窗口。要求系统安装 .NET Framework 4.8。
 
 <img width="1240" height="780" alt="Snipaste_2026-12-21_17-37-18" src="https://github.com/user-attachments/assets/bb709a7d-f743-4383-9741-8904b70680ca" />
+
 ## 界面特点：拥有非常apple的圆角和半透明的背景
+
+[📦 下载发行版 v1.0.0](https://github.com/DylianE11N/paperpass-report-extractor/releases/tag/v1.0.0)
 
 ## 编译
 
